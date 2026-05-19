@@ -1,0 +1,625 @@
+/* ========================================== */
+/* 1. SETUP & PREMIUM ENGLISH FONTS           */
+/* ========================================== */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* เนื้อหาทั่วไปใช้ Poppins */
+body {
+    background-color: #3b1950;
+    background-image:
+        linear-gradient(180deg, rgba(255, 248, 239, 0.16), rgba(255, 248, 239, 0.03)),
+        radial-gradient(circle at 20% 10%, rgba(212, 175, 55, 0.16), transparent 18%),
+        radial-gradient(circle at 80% 20%, rgba(212, 175, 55, 0.12), transparent 16%),
+        url('1000014997.png');
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-blend-mode: overlay;
+    color: #f2ece9;
+    font-family: 'Poppins', 'Sarabun', sans-serif;
+    line-height: 1.6;
+}
+
+/* ปรับสีข้อความบนพื้นขาว-พื้นอ่อน ให้อ่านง่าย */
+.staff-card,
+.promo-card,
+.branch-card,
+.contact-form-section,
+.modal-content,
+.contact-info-section {
+    color: #342749 !important;
+}
+
+.staff-card h3,
+.promo-card h3,
+.branch-card h3,
+.modal-content h2,
+.modal-content h3,
+.modal-content p,
+.modal-content label,
+.contact-form-section p,
+.contact-form-section label {
+    color: #2c1a3b !important;
+}
+
+/* หัวข้อใหญ่ๆ ใช้ Playfair Display เพื่อความหรูหรา */
+h1, h2, h3, .logo a, .shop-details-header h2 {
+    font-family: 'Playfair Display', 'Prompt', serif;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+a {
+    text-decoration: none;
+    color: #D4AF37; /* สีทอง */
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    color: #321442; /* สีม่วงเข้ม */
+}
+
+/* ========================================== */
+/* 2. HEADER & NAVIGATION (แถบเมนูม่วง-ทอง)    */
+/* ========================================== */
+header {
+    background-color: #ffffff;
+    box-shadow: 0 2px 15px rgba(50, 20, 66, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+nav a strong {
+    color: #321442;
+    font-size: 1.3rem;
+}
+
+.nav-links a {
+    color: #555555;
+    font-weight: 500;
+    padding: 8px 12px;
+}
+
+.nav-links a:hover {
+    color: #D4AF37;
+}
+
+/* ปุ่มล็อกอิน / สมัครสมาชิก */
+.btn-login {
+    font-weight: 500;
+    color: #321442 !important;
+}
+.btn-login:hover {
+    color: #D4AF37 !important;
+}
+
+.btn-register {
+    background: #D4AF37;
+    color: #ffffff !important;
+    box-shadow: 0 4px 10px rgba(212, 175, 55, 0.2);
+}
+
+.btn-register:hover {
+    background: #321442 !important;
+    box-shadow: 0 4px 10px rgba(50, 20, 66, 0.2);
+}
+
+/* ========================================== */
+/* 3. PAGE LAYOUT & SURFACE                   */
+/* ========================================== */
+header nav {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    gap: 1.5rem !important;
+    padding: 20px 5% !important;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo img {
+    height: 100px !important;
+    width: 100px !important;
+    max-height: 100px !important;
+    display: block;
+    border-radius: 50% !important;
+    object-fit: cover !important;
+    overflow: hidden;
+    background: #ffffff;
+}
+
+.nav-links {
+    display: flex !important;
+    gap: 22px !important;
+    align-items: center !important;
+    list-style: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.nav-links a {
+    color: #54446b !important;
+    font-weight: 500;
+    padding: 10px 14px;
+    border-radius: 999px;
+}
+
+.nav-links a:hover {
+    background: rgba(212, 175, 55, 0.12) !important;
+    color: #321442 !important;
+}
+
+.auth-buttons {
+    display: flex !important;
+    gap: 0.85rem !important;
+    align-items: center !important;
+}
+
+.auth-buttons a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 18px;
+    border-radius: 999px;
+    transition: all 0.25s ease;
+}
+
+.main-wrapper, main {
+    padding: 50px 5% !important;
+    min-height: 60vh !important;
+    background: transparent !important;
+}
+
+header {
+    background-color: rgba(255, 250, 247, 0.95) !important;
+}
+
+.hero-section {
+    background: linear-gradient(135deg, #fffaf5 0%, #f9f1ed 100%) !important;
+    padding: 70px 30px !important;
+    border-radius: 24px !important;
+    box-shadow: 0 25px 70px rgba(50, 20, 66, 0.08) !important;
+    margin-bottom: 40px !important;
+    text-align: center !important;
+}
+
+.hero-section h1 {
+    font-size: clamp(2.6rem, 4.5vw, 4rem) !important;
+    color: #321442 !important;
+    line-height: 1.05;
+}
+
+.hero-section p {
+    font-size: 1.05rem !important;
+    color: #5f4a6b !important;
+    margin-top: 1.4rem !important;
+    max-width: 720px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+main > h1,
+main > h2,
+main > h3,
+main > .page-title,
+.page-title {
+    color: #ffffff !important;
+    text-shadow: 0 2px 14px rgba(0, 0, 0, 0.25) !important;
+}
+
+a[style*="background"] {
+    background: #321442 !important;
+    color: #ffffff !important;
+    border-radius: 999px !important;
+    padding: 12px 22px !important;
+    text-decoration: none !important;
+    display: inline-flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    box-shadow: 0 14px 30px rgba(50, 20, 66, 0.16) !important;
+}
+
+a[style*="background"]:hover {
+    background: #D4AF37 !important;
+    color: #321442 !important;
+    transform: translateY(-1px) !important;
+}
+
+.hero-cta,
+.promo-cta,
+.branch-button,
+.open-booking-btn,
+.submit-btn,
+.btn-register,
+button {
+    background: #321442 !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 999px !important;
+    padding: 12px 24px !important;
+    text-align: center !important;
+    cursor: pointer !important;
+    box-shadow: 0 14px 30px rgba(50, 20, 66, 0.16) !important;
+    transition: all 0.25s ease !important;
+}
+
+.btn-login {
+    background: transparent !important;
+    color: #321442 !important;
+    border: 1px solid rgba(50, 20, 66, 0.18) !important;
+}
+
+.hero-cta:hover,
+.promo-cta:hover,
+.branch-button:hover,
+.open-booking-btn:hover,
+.submit-btn:hover,
+.btn-register:hover,
+button:hover {
+    background: #D4AF37 !important;
+    color: #321442 !important;
+    transform: translateY(-1px) !important;
+}
+
+.page-title {
+    text-align: center !important;
+    margin-bottom: 1rem !important;
+    color: #321442 !important;
+}
+
+.section-intro {
+    text-align: center !important;
+    color: #6a5c77 !important;
+    margin-bottom: 2.2rem !important;
+    max-width: 760px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+.staff-grid,
+.promo-grid,
+.branches-container,
+.contact-wrapper {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 30px !important;
+    justify-content: center !important;
+}
+
+.staff-card,
+.promo-card,
+.branch-card,
+.contact-form-section,
+.contact-info-section,
+.payment-container,
+.large-map-placeholder,
+.system-placeholder {
+    background: #fff7f0 !important;
+    border: 1px solid rgba(212, 175, 55, 0.18) !important;
+    border-radius: 22px !important;
+    padding: 25px !important;
+    box-shadow: 0 20px 50px rgba(50, 20, 66, 0.08) !important;
+    transition: all 0.3s ease !important;
+}
+
+.staff-card:hover,
+.promo-card:hover,
+.branch-card:hover,
+.contact-form-section:hover,
+.contact-info-section:hover {
+    transform: translateY(-5px) !important;
+    box-shadow: 0 28px 80px rgba(50, 20, 66, 0.12) !important;
+}
+
+.staff-card,
+.promo-card,
+.branch-card {
+    width: 100% !important;
+    max-width: 360px !important;
+}
+
+.branch-card {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+}
+
+.branch-card > div {
+    flex: 1 1 230px !important;
+}
+
+.promo-img-placeholder,
+.staff-image,
+.map-placeholder,
+.large-map-placeholder,
+.system-placeholder {
+    border-radius: 18px !important;
+    overflow: hidden !important;
+}
+
+.promo-img-placeholder,
+.staff-image,
+.system-placeholder {
+    background: #f5f1ee !important;
+    min-height: 190px !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    color: #7f6a87 !important;
+    font-size: 1rem !important;
+}
+
+.staff-image {
+    width: 150px !important;
+    height: 150px !important;
+    margin: 0 auto 18px auto !important;
+    border-radius: 50% !important;
+    border: 4px solid rgba(212, 175, 55, 0.25) !important;
+}
+
+.shop-details-header {
+    border-bottom: 2px solid #D4AF37 !important;
+    padding-bottom: 12px !important;
+    margin-bottom: 25px !important;
+}
+
+.shop-details-header h2 {
+    color: #321442 !important;
+    margin: 0 !important;
+}
+
+.shop-details-header p {
+    margin: 8px 0 0 !important;
+    color: #6a5c77 !important;
+}
+
+.form-row,
+.contact-form-section form > div,
+.modal-content form > div {
+    margin-bottom: 16px !important;
+}
+
+label {
+    display: block !important;
+    margin-bottom: 8px !important;
+    color: #4e3c5b !important;
+    font-weight: 600 !important;
+}
+
+footer {
+    background-color: #1A0A24 !important;
+    color: #d3c4d4 !important;
+    padding: 55px 5% !important;
+}
+
+.footer-container {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: space-between !important;
+    gap: 30px !important;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-info,
+.footer-map {
+    flex: 1 1 280px !important;
+}
+
+footer h3,
+footer h2,
+footer h1 {
+    color: #D4AF37 !important;
+}
+
+footer p,
+footer li,
+footer a {
+    color: #BDB3C2 !important;
+}
+
+.footer-bottom {
+    text-align: center !important;
+    margin-top: 35px !important;
+    border-top: 1px solid rgba(212, 175, 55, 0.15) !important;
+    padding-top: 22px !important;
+}
+
+footer a:hover {
+    color: #ffffff !important;
+}
+
+.modal-overlay {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    background: rgba(0, 0, 0, 0.65) !important;
+    justify-content: center !important;
+    align-items: center !important;
+    z-index: 9999 !important;
+}
+
+.modal-content {
+    background: #ffffff !important;
+    width: min(92%, 560px) !important;
+    max-width: 560px !important;
+    padding: 32px !important;
+    position: relative !important;
+    border-radius: 22px !important;
+    box-shadow: 0 25px 70px rgba(50, 20, 66, 0.18) !important;
+}
+
+.close-btn,
+.modal-content > button {
+    position: absolute !important;
+    top: 16px !important;
+    right: 18px !important;
+    font-size: 26px !important;
+    cursor: pointer !important;
+    background: transparent !important;
+    border: none !important;
+    color: #321442 !important;
+}
+
+.main-light {
+    background: #fffafa !important;
+}
+
+@media (max-width: 900px) {
+    header nav,
+    .footer-container,
+    .auth-buttons,
+    .staff-grid,
+    .promo-grid,
+    .branches-container,
+    .contact-wrapper,
+    .branch-card {
+        flex-direction: column !important;
+        align-items: stretch !important;
+    }
+    .branch-card > div {
+        width: 100% !important;
+        text-align: left !important;
+    }
+    .hero-section {
+        padding: 45px 20px !important;
+    }
+}
+
+@media (max-width: 600px) {
+    .nav-links {
+        gap: 12px !important;
+    }
+    .auth-buttons {
+        justify-content: center !important;
+    }
+    .btn-register,
+    .hero-cta,
+    .promo-cta,
+    .branch-button,
+    .submit-btn,
+    button {
+        width: 100% !important;
+    }
+}
+input[type="text"],
+input[type="password"],
+input[type="tel"],
+input[type="email"],
+input[type="date"],
+input[type="time"],
+select,
+textarea {
+    border: 1px solid #E5D9EB !important; /* เส้นขอบอมม่วงจางๆ */
+    background-color: #ffffff;
+    border-radius: 6px !important;
+    outline: none;
+    padding: 10px;
+    transition: all 0.3s ease;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #D4AF37 !important;
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.15);
+}
+
+button, .submit-btn, .open-booking-btn {
+    background: #321442 !important; /* ปุ่มหลักเป็นสีม่วงเข้ม */
+    color: #ffffff !important;
+    transition: all 0.3s ease;
+    border: none;
+    font-weight: 500;
+}
+
+button:hover, .open-booking-btn:hover {
+    background: #D4AF37 !important; /* โฮเวอร์แล้วเปลี่ยนเป็นสีทอง */
+    transform: translateY(-1px);
+}
+
+/* ========================================== */
+/* 4. CARDS & SECTIONS (ปรับแต่งกรอบให้เข้าธีม) */
+/* ========================================== */
+.staff-card, .promo-card, .branch-card, .login-box, .register-box, .contact-form-section,
+.large-map-placeholder, .system-placeholder {
+    background: #fff7f0 !important;
+    border: 1px solid #E5D9EB !important;
+    border-radius: 12px !important; /* มนขึ้นดูพรีเมียมขึ้น */
+    transition: all 0.3s ease;
+}
+
+.modal-content {
+    background: #fff8f2 !important;
+}
+
+
+.staff-card:hover, .promo-card:hover, .branch-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(50, 20, 66, 0.08) !important;
+    border-color: #D4AF37 !important;
+}
+
+.staff-image {
+    border: 3px solid #E5D9EB;
+}
+
+/* ========================================== */
+/* 5. POPUP MODALS                            */
+/* ========================================== */
+.modal-content {
+    border-radius: 12px !important;
+    box-shadow: 0 25px 50px rgba(50, 20, 66, 0.2);
+    border-top: 5px solid #D4AF37; /* เพิ่มเส้นขอบทองด้านบนป๊อปอัป */
+}
+
+.shop-details-header {
+    border-bottom: 2px solid #D4AF37 !important;
+}
+.shop-details-header h2 {
+    color: #321442 !important;
+}
+
+/* ========================================== */
+/* 6. GLOBAL FOOTER (ส่วนท้ายเว็บม่วงเข้มหรู)   */
+/* ========================================== */
+footer {
+    background-color: #1A0A24 !important; /* ม่วงเกือบดำ หรูหรามาก */
+}
+
+footer h3 {
+    color: #D4AF37 !important; /* หัวข้อสีทอง */
+}
+
+footer p {
+    color: #BDB3C2 !important; /* ตัวหนังสือสีเทาอมม่วงจางๆ */
+}
+
+.map-placeholder {
+    background: #251230 !important;
+    color: #8C7C94 !important;
+}
+
+/* ========================================== */
+/* 7. RESPONSIVE DESIGN                       */
+/* ========================================== */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+        padding: 20px 5% !important;
+    }
+    .nav-links {
+        gap: 10px !important;
+    }
+}

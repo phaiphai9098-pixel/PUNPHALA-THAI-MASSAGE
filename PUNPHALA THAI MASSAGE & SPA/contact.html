@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Punphara Thai Massage</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER / NAVIGATION -->
+    <header>
+        <nav style="display: flex; justify-content: space-between; align-items: center; padding: 15px 5%;">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="logo.png" alt="Punphara Thai Massage" style="height: 90px; width: auto; display: block;">
+                </a>
+            </div>
+            <ul class="nav-links" style="display: flex; list-style: none; gap: 20px; margin: 0; padding: 0;">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="promotions.html">Promotions</a></li>
+                <li><a href="branches.html">Branches</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="auth-buttons" style="display: flex; gap: 10px;">
+                <a href="#" id="open-login" class="btn-login" style="align-self: center; text-decoration: none; color: #333;">Login</a>
+                <a href="#" id="open-register" class="btn-register" style="background: #b5832a; color: white; padding: 8px 16px; text-decoration: none; border-radius: 4px;">Register</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT - CONTACT US -->
+    <main style="padding: 50px 5%; min-height: 60vh; background: #fdfbf7;">
+        <h1 style="text-align: center; color: #2c2314;">Contact Punphara</h1>
+        <p style="text-align: center; color: #666; margin-bottom: 45px;">If you have questions, feedback, or service inquiries, send us a message anytime.</p>
+
+        <div class="contact-wrapper" style="display: flex; flex-wrap: wrap; gap: 50px; max-width: 1000px; margin: 0 auto;">
+            
+            <!-- ฝั่งซ้าย: แบบฟอร์มติดต่อ -->
+            <section class="contact-form-section" style="background: #ffffff; padding: 30px; border-radius: 8px; border: 1px solid #e2d7c5; flex: 1; min-width: 320px; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+                <h2 style="color: #b5832a; margin-top: 0; margin-bottom: 20px;">Send us a Message</h2>
+                <form action="contact.html" method="POST">
+                    <div style="margin-bottom: 15px;">
+                        <label style="display: block; margin-bottom: 5px;">Your Full Name:</label>
+                        <input type="text" name="customer_name" required style="width: 100%; padding: 10px; box-sizing: border-box; border: 1px solid #ccc; border-radius: 4px;">
+                    </div>
+                    <div style="margin-bottom: 15px;">
+                        <label style="display: block; margin-bottom: 5px;">Contact Phone:</label>
+                        <input type="tel" name="customer_phone" required style="width: 100%; padding: 10px; box-sizing: border-box; border: 1px solid #ccc; border-radius: 4px;">
+                    </div>
+                    <div style="margin-bottom: 15px;">
+                        <label style="display: block; margin-bottom: 5px;">Email:</label>
+                        <input type="email" name="customer_email" style="width: 100%; padding: 10px; box-sizing: border-box; border: 1px solid #ccc; border-radius: 4px;">
+                    </div>
+                    <div style="margin-bottom: 15px;">
+                        <label style="display: block; margin-bottom: 5px;">Subject:</label>
+                        <input type="text" name="subject" required placeholder="e.g. Package inquiry, Service feedback" style="width: 100%; padding: 10px; box-sizing: border-box; border: 1px solid #ccc; border-radius: 4px;">
+                    </div>
+                    <div style="margin-bottom: 20px;">
+                        <label style="display: block; margin-bottom: 5px;">Message Details:</label>
+                        <textarea name="message" required rows="5" style="width: 100%; padding: 10px; box-sizing: border-box; border: 1px solid #ccc; border-radius: 4px; resize: vertical;"></textarea>
+                    </div>
+                    <button type="submit" style="background: #b5832a; color: white; border: none; padding: 12px 25px; border-radius: 4px; cursor: pointer; font-size: 16px; width: 100%;">Send Message</button>
+                </form>
+            </section>
+
+            <!-- ฝั่งขวา: ข้อมูลช่องทางโซเชียลและการติดต่อโดยตรง -->
+            <section class="contact-info-section" style="flex: 1; min-width: 320px; display: flex; flex-direction: column; justify-content: space-between;">
+                <div style="background: #2c2314; color: white; padding: 30px; border-radius: 8px;">
+                    <h2 style="color: #b5832a; margin-top: 0; border-bottom: 1px solid #443a29; padding-bottom: 10px;">Main Contact Channels</h2>
+                    <p style="margin: 15px 0;"><strong>Head Office:</strong> 123/4 Sukhumvit Road, Khlong Toei, Bangkok 10110</p>
+                    <p style="margin: 15px 0;"><strong>Main Phone:</strong> 02-xxx-xxxx</p>
+                    <p style="margin: 15px 0;"><strong>Hotline:</strong> 08x-xxx-xxxx</p>
+                    <p style="margin: 15px 0;"><strong>Email:</strong> contact@ruanmontra-massage.com</p>
+                    <p style="margin: 15px 0;"><strong>Line Official ID:</strong> @ruanmontramassage</p>
+                    <p style="margin: 15px 0;"><strong>Facebook:</strong> Punphara Thai Massage</p>
+                </div>
+
+                <div class="large-map-placeholder" style="background: #e2d7c5; height: 300px; margin-top: 20px; border-radius: 8px; overflow: hidden; border: none;">
+                    <iframe src="https://www.google.com/maps?q=-33.7568179,150.6949978&z=15&output=embed" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- LOGIN / REGISTER MODALS -->
+    <div id="login-modal" class="modal-overlay" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.7); display: none; justify-content: center; align-items: center; z-index: 9999;">
+        <div class="modal-content" style="background: #ffffff; width: 90%; max-width: 450px; padding: 30px; position: relative; border-radius: 8px;">
+            <button type="button" id="close-login" style="position: absolute; top: 10px; right: 15px; font-size: 24px; cursor: pointer; background: none; border: none;">&times;</button>
+            <h2 style="margin-top: 0; color: #b5832a;">Login</h2>
+            <form onsubmit="return handleLogin(event)" style="display: grid; gap: 15px;">
+                <div>
+                    <label style="display: block; margin-bottom: 5px;">Email or Username:</label>
+                    <input type="text" name="login_user" required style="width: 100%; padding: 10px; box-sizing: border-box;">
+                </div>
+                <div>
+                    <label style="display: block; margin-bottom: 5px;">Password:</label>
+                    <input type="password" name="login_password" required style="width: 100%; padding: 10px; box-sizing: border-box;">
+                </div>
+                <button type="submit" style="background: #b5832a; color: white; border: none; padding: 12px 20px; border-radius: 4px; cursor: pointer;">Login</button>
+            </form>
+            <p style="margin-top: 15px; color: #666; font-size: 14px;">Don't have an account? <a href="#" id="switch-to-register" style="color: #b5832a; text-decoration: none;">Register here</a></p>
+        </div>
+    </div>
+
+    <div id="register-modal" class="modal-overlay" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.7); display: none; justify-content: center; align-items: center; z-index: 9999;">
+        <div class="modal-content" style="background: #ffffff; width: 90%; max-width: 450px; padding: 30px; position: relative; border-radius: 8px;">
+            <button type="button" id="close-register" style="position: absolute; top: 10px; right: 15px; font-size: 24px; cursor: pointer; background: none; border: none;">&times;</button>
+            <h2 style="margin-top: 0; color: #b5832a;">Register</h2>
+            <form onsubmit="return handleRegister(event)" style="display: grid; gap: 15px;">
+                <div>
+                    <label style="display: block; margin-bottom: 5px;">First Name:</label>
+                    <input type="text" name="register_firstname" required style="width: 100%; padding: 10px; box-sizing: border-box;">
+                </div>
+                <div>
+                    <label style="display: block; margin-bottom: 5px;">Last Name:</label>
+                    <input type="text" name="register_lastname" required style="width: 100%; padding: 10px; box-sizing: border-box;">
+                </div>
+                <div>
+                    <label style="display: block; margin-bottom: 5px;">Email:</label>
+                    <input type="email" name="register_email" required style="width: 100%; padding: 10px; box-sizing: border-box;">
+                </div>
+                <div>
+                    <label style="display: block; margin-bottom: 5px;">Password:</label>
+                    <input type="password" name="register_password" required style="width: 100%; padding: 10px; box-sizing: border-box;">
+                </div>
+                <button type="submit" style="background: #b5832a; color: white; border: none; padding: 12px 20px; border-radius: 4px; cursor: pointer;">Register</button>
+            </form>
+            <p style="margin-top: 15px; color: #666; font-size: 14px;">Already have an account? <a href="#" id="switch-to-login" style="color: #b5832a; text-decoration: none;">Login here</a></p>
+        </div>
+    </div>
+
+    <!-- GLOBAL FOOTER -->
+    <footer style="background: #52504d; color: #ffffff; padding: 40px 5%;">
+        <div class="footer-container" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 30px;">
+            <div class="footer-info" style="flex: 1; min-width: 250px;">
+                <h3>Punphara Thai Massage</h3>
+                <p><strong>Phone:</strong> 02-xxx-xxxx, 08x-xxx-xxxx</p>
+                <p><strong>Email:</strong> contact@ruanmontra-massage.com</p>
+                <p><strong>Line Official:</strong> @ruanmontramassage</p>
+                <p><strong>Open Hours:</strong> Daily 10:00 AM - 10:00 PM</p>
+            </div>
+            <div class="footer-map" style="flex: 1; min-width: 300px;">
+                <div class="map-placeholder" style="background: #42403d; height: 200px; display: flex; justify-content: center; align-items: center; color: #aaa; border-radius: 4px;">
+                 <iframe src="https://www.google.com/maps?q=-33.7568179,150.6949978&z=15&output=embed" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom" style="text-align: center; margin-top: 30px; border-top: 1px solid #443a29; padding-top: 15px;">
+            <p>&copy; 2026 Punphara Thai Massage. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const loginModal = document.getElementById('login-modal');
+        const registerModal = document.getElementById('register-modal');
+        const openLogin = document.getElementById('open-login');
+        const openRegister = document.getElementById('open-register');
+        const closeLogin = document.getElementById('close-login');
+        const closeRegister = document.getElementById('close-register');
+        const switchToRegister = document.getElementById('switch-to-register');
+        const switchToLogin = document.getElementById('switch-to-login');
+
+        function safeAddListener(element, event, handler) {
+            if (element) {
+                element.addEventListener(event, handler);
+            }
+        }
+
+        function openModal(modal) {
+            if (modal) modal.style.display = 'flex';
+        }
+
+        function closeModal(modal) {
+            if (modal) modal.style.display = 'none';
+        }
+
+        safeAddListener(openLogin, 'click', event => {
+            event.preventDefault();
+            openModal(loginModal);
+        });
+
+        safeAddListener(openRegister, 'click', event => {
+            event.preventDefault();
+            openModal(registerModal);
+        });
+
+        safeAddListener(closeLogin, 'click', () => {
+            closeModal(loginModal);
+        });
+
+        safeAddListener(closeRegister, 'click', () => {
+            closeModal(registerModal);
+        });
+
+        safeAddListener(loginModal, 'click', event => {
+            if (event.target === loginModal) {
+                closeModal(loginModal);
+            }
+        });
+
+        safeAddListener(registerModal, 'click', event => {
+            if (event.target === registerModal) {
+                closeModal(registerModal);
+            }
+        });
+
+        safeAddListener(switchToRegister, 'click', event => {
+            event.preventDefault();
+            closeModal(loginModal);
+            openModal(registerModal);
+        });
+
+        safeAddListener(switchToLogin, 'click', event => {
+            event.preventDefault();
+            closeModal(registerModal);
+            openModal(loginModal);
+        });
+
+        function handleLogin(event) {
+            event.preventDefault();
+            closeModal(loginModal);
+            alert('Login successful (demo only)');
+            return false;
+        }
+
+        function handleRegister(event) {
+            event.preventDefault();
+            closeModal(registerModal);
+            alert('Registration successful (demo only)');
+            return false;
+        }
+    </script>
+</body>
+</html>

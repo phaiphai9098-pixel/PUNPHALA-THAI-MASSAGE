@@ -1,0 +1,133 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Punphara Thai Massage</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========================================== -->
+    <!-- 1. POPUP PROMOTION (เธเนเธญเธเธญเธฑเธเนเธฃเธเน€เธฃเธดเนเธก - เธเธฅเนเธญเธเธเธฒเธง) -->
+    <!-- ========================================== -->
+    <div id="promo-modal" class="modal-overlay" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.7); display: flex; justify-content: center; align-items: center; z-index: 9999;">
+        <div class="modal-content" style="background: #ffffff; width: 80%; max-width: 500px; height: 400px; padding: 20px; position: relative; border-radius: 8px; text-align: center;">
+            <!-- เธเธธเนเธกเธเธฒเธเธเธฒเธ—เธชเธณเธซเธฃเธฑเธเธเธดเธ” -->
+            <button type="button" id="close-promo" class="close-btn" style="position: absolute; top: 10px; right: 15px; font-size: 24px; cursor: pointer; background: none; border: none;">&times;</button>
+            
+            <h2>Monthly Special Promotion</h2>
+            <div class="promo-image-placeholder" style="border: 2px dashed #ccc; height: 80%; display: flex; justify-content: center; align-items: center; color: #999;">
+                [ Image placeholder for future promotion ]
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- 2. HEADER & NAVIGATION (เนเธ–เธเน€เธกเธเธนเธซเธฅเธฑเธเธ—เธธเธเธซเธเนเธฒ) -->
+    <!-- ========================================== -->
+    <header>
+        <nav style="display: flex; justify-content: space-between; align-items: center; padding: 15px 5%;">
+            <div class="logo">
+                <a href="index.html"><img src="logo.png" alt="Punphara Thai Massage" style="height: 80px; max-height: 100px;"></a>
+            </div>
+            <ul class="nav-links" style="display: flex; list-style: none; gap: 20px;">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="promotions.html">Promotions</a></li>
+                <li><a href="branches.html">Branches</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <!-- Login / Register Buttons -->
+            <div class="auth-buttons" style="display: flex; gap: 10px;">
+                <a href="#" id="open-login" class="btn-login" style="text-decoration: none; color: inherit;">Login</a>
+                <a href="#" id="open-register" class="btn-register" style="background: #b5832a; color: white; padding: 5px 10px; text-decoration: none; border-radius: 4px;">Register</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ========================================== -->
+    <!-- 3. MAIN CONTENT (เน€เธเธทเนเธญเธซเธฒเธซเธเนเธฒเนเธฃเธ) -->
+    <!-- ========================================== -->
+    <main style="padding: 50px 5%; min-height: 60vh;">
+        <section class="hero-section" style="text-align: center;">
+            <h1>Welcome to Punphara Thai Massage & Spa</h1>
+            <p> Healing Touch with Traditional Thai massage.</p>
+            <a href="services.html" style="background: #b5832a; color: white; padding: 12px 24px; text-decoration: none; border-radius: 4px; display: inline-block; margin-top: 20px;">View Services & Book</a>
+        </section>
+    </main>
+
+    <!-- LOGIN / REGISTER MODALS -->
+    <div id="login-modal" class="modal-overlay" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.7); display: none; justify-content: center; align-items: center; z-index: 9999;">
+        <div class="modal-content" style="background: #ffffff; width: 90%; max-width: 450px; padding: 30px; position: relative; border-radius: 8px;">
+            <button type="button" id="close-login" style="position: absolute; top: 10px; right: 15px; font-size: 24px; cursor: pointer; background: none; border: none;">&times;</button>
+            <h2 style="margin-top: 0; color: #b5832a;">Login</h2>
+            <form onsubmit="return handleLogin(event)" style="display: grid; gap: 15px;">
+                <div>
+                    <label style="display: block; margin-bottom: 5px;">Email or Username:</label>
+                    <input type="text" name="login_user" required style="width: 100%; padding: 10px; box-sizing: border-box;">
+                </div>
+                <div>
+                    <label style="display: block; margin-bottom: 5px;">Password:</label>
+                    <input type="password" name="login_password" required style="width: 100%; padding: 10px; box-sizing: border-box;">
+                </div>
+                <button type="submit" style="background: #b5832a; color: white; border: none; padding: 12px 20px; border-radius: 4px; cursor: pointer;">Login</button>
+            </form>
+            <p style="margin-top: 15px; color: #666; font-size: 14px;">Don't have an account? <a href="#" id="switch-to-register" style="color: #b5832a; text-decoration: none;">Register here</a></p>
+        </div>
+    </div>
+
+    <div id="register-modal" class="modal-overlay" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.7); display: none; justify-content: center; align-items: center; z-index: 9999;">
+        <div class="modal-content" style="background: #ffffff; width: 90%; max-width: 450px; padding: 30px; position: relative; border-radius: 8px;">
+            <button type="button" id="close-register" style="position: absolute; top: 10px; right: 15px; font-size: 24px; cursor: pointer; background: none; border: none;">&times;</button>
+            <h2 style="margin-top: 0; color: #b5832a;">Register</h2>
+            <form onsubmit="return handleRegister(event)" style="display: grid; gap: 15px;">
+                <div>
+                    <label style="display: block; margin-bottom: 5px;">First Name:</label>
+                    <input type="text" name="register_firstname" required style="width: 100%; padding: 10px; box-sizing: border-box;">
+                </div>
+                <div>
+                    <label style="display: block; margin-bottom: 5px;">Last Name:</label>
+                    <input type="text" name="register_lastname" required style="width: 100%; padding: 10px; box-sizing: border-box;">
+                </div>
+                <div>
+                    <label style="display: block; margin-bottom: 5px;">Email:</label>
+                    <input type="email" name="register_email" required style="width: 100%; padding: 10px; box-sizing: border-box;">
+                </div>
+                <div>
+                    <label style="display: block; margin-bottom: 5px;">Password:</label>
+                    <input type="password" name="register_password" required style="width: 100%; padding: 10px; box-sizing: border-box;">
+                </div>
+                <button type="submit" style="background: #b5832a; color: white; border: none; padding: 12px 20px; border-radius: 4px; cursor: pointer;">Register</button>
+            </form>
+            <p style="margin-top: 15px; color: #666; font-size: 14px;">Already have an account? <a href="#" id="switch-to-login" style="color: #b5832a; text-decoration: none;">Login here</a></p>
+        </div>
+    </div>
+    <!-- 4. GLOBAL FOOTER (เธชเนเธงเธเธ—เนเธฒเธขเน€เธงเนเธ - เนเธชเธ”เธเธ—เธธเธเธซเธเนเธฒ) -->
+    <!-- ========================================== -->
+    <footer style="background: #2c2314; color: #ffffff; padding: 40px 5%;">
+        <div class="footer-container" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 30px;">
+            <!-- เธเนเธญเธกเธนเธฅเธ•เธดเธ”เธ•เนเธญ -->
+            <div class="footer-info" style="flex: 1; min-width: 250px;">
+                <h3>Punphara Thai Massage & Spa(Main Official)</h3>
+                <p><strong>Phone:</strong> 0493292941</p>
+                <p><strong>Email:</strong> contact@ruanmontra-massage.com</p>
+                <p><strong>Line Official:</strong> @ruanmontramassage</p>
+                <p><strong>Open Hours:</strong> Daily 10:00 AM - 9:00 PM </p>
+            </div>
+            <div class="footer-map" style="flex: 1; min-width: 300px;">
+                <div class="map-placeholder" style="background: #443a29; height: 200px; border-radius: 4px; overflow: hidden;">
+                    <iframe src="https://www.google.com/maps?q=-33.7568179,150.6949978&z=15&output=embed" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom" style="text-align: center; margin-top: 30px; border-top: 1px solid #443a29; padding-top: 15px;">
+            <p>&copy; 2026 Punphara Thai Massage. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script-fix.js" defer></script>
+
+</body>
+</html>
+
